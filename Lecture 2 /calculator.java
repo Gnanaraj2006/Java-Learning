@@ -7,10 +7,10 @@ public class calculator {
         int ans = 0;
 
         while (true) {
-            System.out.print("Enter a operation");
+            System.out.print("Enter a operation :");
             char op = input.next().trim().charAt(0);
             if (op == '+' || op == '*' || op == '/' || op == '%' || op == '-') {
-
+                System.out.print("Enter a two numbers :");
                 int num1 = input.nextInt();
                 int num2 = input.nextInt();
             
