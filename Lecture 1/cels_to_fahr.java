@@ -11,5 +11,5 @@ public class cels_to_fahr {
         System.out.println("the celsius to fahrenheit is "+ fahrenheit);
 
     }
-    
+
 }

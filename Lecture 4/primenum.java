@@ -2,11 +2,18 @@ import java.util.Scanner;
 
 public class primenum {
     public static void main(String[] args) {
-        Scanner in = new Scanner(System.in);
+        // Scanner in = new Scanner(System.in);
        
-            int n = in.nextInt();
-            boolean ans = isprime(n);
-            System.out.println(ans);
+        //     int n = in.nextInt();
+        //     boolean ans = isprime(n);
+        //     System.out.println(ans);
+
+        for(int i=0;i<=1000;i++){
+           if (isprime(i)) {
+            System.out.println(i);
+           }
+            
+        }
         
     }
 
