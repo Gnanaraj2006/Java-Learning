@@ -14,16 +14,32 @@ public class input {
 //     System.out.println("Element at index " + i + ": " + arr[i]);
 
 int[] arr = new int[5];
-System.out.println(Arrays.toString(arr));
+System.out.println(arr);
+
+int[] krish = new int[5];
 
 
+
+
+// for(int i = 0;i<krish.length;i++){
+//     krish[i] = in.nextInt();
+    
+// }
+
+for(int num : krish){
+    krish[num] = in.nextInt();
+    System.out.println(num);
 }
 
+
+
+    }
 static void krish()
 {
     System.out.println("krish");
 
 }
+
 
 
 
