@@ -2,7 +2,7 @@ public class scope {
     public static void main(String[] args) {
         int a = 10;
         int b = 20;
-        
+        scope(a);
         
         {
         //    int a=90; a is initialized out the funtion we cannot intiliaze a again
