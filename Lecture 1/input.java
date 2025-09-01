@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
-public class input{
-    public static void main(String[] args){
+ class input{
+   public static void main(String[] args){
 
         try (Scanner in = new Scanner(System.in)) {
             // System.out.print("Print some number :");

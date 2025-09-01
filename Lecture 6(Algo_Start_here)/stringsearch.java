@@ -5,15 +5,15 @@ public class stringsearch {
         System.out.println(search(arr, target));
     }
 
-    static boolean search(String ar,char target){
+    static int search(String ar,char target){
             if(ar==null){
-                return false;
+                return -1;
             }
             for(int i=0;i<ar.length();i++){
                 if (target==ar.charAt(i)) {
-                    return true;
+                    return i;
                 }
             }
-            return false;
+            return -1;
     }
 }
