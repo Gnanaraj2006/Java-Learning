@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
- class input{
+class Input{
    public static void main(String[] args){
 
         try (Scanner in = new Scanner(System.in)) {
