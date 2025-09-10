@@ -1,12 +1,11 @@
 package Lecture_8;
 public class ceiling_num {
     public static void main(String[] args) {
-        int[] arr = {1,2,3,5,6};
-        int target  = 3;
+        int[] arr = {1,3,4,6,7};
+        int target  = 5;
         int ans = ceilingnum(arr, target);
         System.out.println(ans);
     }
-
     static int ceilingnum(int[] arr , int target){
         int start = 0;
         int end = arr.length - 1;
@@ -18,7 +17,7 @@ public class ceiling_num {
             start = mid+1;
         }
         else if(target<arr[mid]){
-            end = mid+1;
+            end = mid-1;
         }
         else{
             return mid;
