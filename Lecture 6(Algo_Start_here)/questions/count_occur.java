@@ -8,7 +8,7 @@ public class count_occur {
         for (int i = 0; i < arr.length; i++) {
             if (target == arr[i]) {
                 count++;
-            }
+            }//Understanding is important here
         }
         System.out.println(count);
     }
