@@ -1,2 +1,1 @@
-# Java-kunal-course
-Just Learning Java and DSA !!
+# Java-DSA-Track
