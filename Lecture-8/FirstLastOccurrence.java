@@ -1,4 +1,4 @@
-package Lecture_8;
+
 public class FirstLastOccurrence {
     public static int firstOccurrence(int[] arr, int target) {
         int start = 0, end = arr.length - 1;

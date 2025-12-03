@@ -1,4 +1,4 @@
-package Lecture_8;
+
 public class smallest_letter {
      public static void main(String[] args) {
       char[] letters = {'c','f','j'};

@@ -1,4 +1,4 @@
-package Lecture_8;
+
 
 public class BsearchInfinity {
     public static void main(String[] args) {
