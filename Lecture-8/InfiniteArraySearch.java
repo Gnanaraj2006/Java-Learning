@@ -6,7 +6,6 @@ public class InfiniteArraySearch {
         int pos = findPosition(arr, target);
         System.out.println("Position: " + pos);
     }
-
     static int findPosition(int[] arr, int target) {
         int start = 0;
         int end = 1;
