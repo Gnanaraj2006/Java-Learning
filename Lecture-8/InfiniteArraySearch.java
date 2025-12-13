@@ -15,7 +15,7 @@ public class InfiniteArraySearch {
             int newStart = end + 1;
             end = end + (end - start + 1) * 2;   // doubling size
             start = newStart;
-            if (end >= arr.length) end = arr.length - 1; // avoid overflow for demo
+
         }
 
         return binarySearch(arr, target, start, end);
