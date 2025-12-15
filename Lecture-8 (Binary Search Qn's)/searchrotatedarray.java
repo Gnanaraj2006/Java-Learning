@@ -15,7 +15,7 @@ public class searchrotatedarray {
                if(arr[mid]>target){
                    start = mid + 1;
                }
-               else if{
+               else{
                    end = mid - 1;
                }
 
@@ -24,12 +24,10 @@ public class searchrotatedarray {
                if(arr[mid]>target){
                    end = mid - 1;
                }
-               else if{
+               else{
                    start = mid + 1;
                }
-               else{
-                   return mid;
-               }
+
            }
        }
 
