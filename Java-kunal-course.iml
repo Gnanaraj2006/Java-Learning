@@ -10,8 +10,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Lecture-5" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Lecture-6 Algorithms" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Lecture-7" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/Lecture-8" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/problems" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Lecture-8 (Binary Search Qn's)" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
