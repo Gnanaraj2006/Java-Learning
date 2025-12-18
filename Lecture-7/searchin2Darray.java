@@ -12,7 +12,6 @@ static boolean twoD_search(int[][] arr,int target){
     int coloumn = arr[0].length;
         int start = 0;
         int end = rows * coloumn - 1;
-
         while (start<=end){
             int mid = start+(end - start)/2;
 
