@@ -3,7 +3,10 @@ public class pattern1 {
 pattern1(4);
 pattern2(4);
 pattern3(4);
+pattern4(4);
+pattern5(5);
     }
+    
     static void pattern1(int n){
         for (int row = 1; row <= n; row++) {
             for (int col = 1; col <= n ; col++) {
@@ -13,8 +16,7 @@ pattern3(4);
         }
         System.out.println();
     }
-
-
+    
     static void pattern2(int n){
         for (int row = 1; row <=n; row++) {//for every row, run the col
             for (int col = 1; col <=row ; col++) {
@@ -29,6 +31,33 @@ pattern3(4);
                 System.out.print("* ");
             }System.out.println();
         }
+        System.out.println();
+    }
 
+    static void pattern4(int p){
+        for (int row = 0; row < p; row++) {
+            for (int col = 0; col < p; col++) {
+                System.out.print("* ");
+            }System.out.println();
+        }
+        System.out.println();
+    }
+
+
+    static void pattern5(int a){
+        for (int row = 1; row <= a; row++) {
+            for (int col = 1; col <=row; col++) {
+                System.out.print(1*col+" ");
+            }
+            System.out.println();
+        }
+    }
+    
+    static void pattern6(int a){
+        for (int row = 0; row < a; row++) {
+            for (int col = 0; col < a; col++) {
+                
+            }
+        }
     }
 }
