@@ -5,6 +5,7 @@ pattern2(4);
 pattern3(4);
 pattern4(4);
 pattern5(5);
+pattern6(5);
     }
     
     static void pattern1(int n){
@@ -51,13 +52,16 @@ pattern5(5);
             }
             System.out.println();
         }
+        System.out.println();
     }
-    
-    static void pattern6(int a){
-        for (int row = 0; row < a; row++) {
-            for (int col = 0; col < a; col++) {
-                
+
+    static void pattern6(int n) {
+        for (int row = 0; row < 2 * n; row++) {
+            int totalColsInRow = row > n ? 2 * n - row : row;
+            for (int col = 0; col < totalColsInRow; col++) {
+                System.out.print("* ");
             }
+            System.out.println();
         }
     }
 }
