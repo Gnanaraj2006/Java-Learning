@@ -12,8 +12,6 @@ public class array {
 
         String[] hello = new String[5];
 
-
-
         for(int i =0; i<hello.length; i++){
             hello[i] = in.next();
             //MODIFY
