@@ -10,10 +10,10 @@ public class array {
         int[] arr = {1, 2, 3, 4};
         System.out.println(Arrays.toString(arr));//1st method
 
-
-
         String[] hello = new String[5];
-        
+
+
+
         for(int i =0; i<hello.length; i++){
             hello[i] = in.next();
             //MODIFY
