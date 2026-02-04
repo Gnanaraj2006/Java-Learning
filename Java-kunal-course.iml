@@ -17,6 +17,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Lecture-11 (Patterns)" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Lecture-12 (Recursion)" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Lecture-13 (Math for DSA)" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/HashMap Java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Lecture-14 (Recursion)" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
