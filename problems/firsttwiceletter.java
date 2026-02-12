@@ -13,9 +13,10 @@ public class firsttwiceletter {
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
 
-            if (!set.add(c)) {
+            if (set.contains(c)) {//if charat i already added and present in set then return otherwise add
                 return c;
             }
+            set.add(c);
         }
 
         return 'a'; // will not reach as per problem constraint
