@@ -13,6 +13,10 @@ public class removedups {
                     j++;
                 }
             }
+
+
+
+
             return j; }
 
 }

@@ -1,6 +1,6 @@
 public class zerofirstnumintnptl {
     public static void main(String[] args) {
-        int a = 00000021323;
+        int a = 021323;
         int count = 0;
 
         while(a>0){
