@@ -16,6 +16,7 @@ public class freq {
                 return i;
             }
         }
+
         return -1;
 
     }
