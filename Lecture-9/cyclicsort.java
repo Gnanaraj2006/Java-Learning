@@ -11,9 +11,6 @@ public class cyclicsort {
 
     static void cyclic(int[] arr){
         int index = 0;
-
-
-
         while(index<arr.length){
             int correct = arr[index] - 1;
             if (arr[index]!=arr[correct]){
