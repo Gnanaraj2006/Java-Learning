@@ -2,7 +2,7 @@ import java.util.Arrays;
 
 public class mergesort {
     public static void main(String[] args) {
-int[] arr = {4,2,1,3,5};
+int[] arr = {4,2,1,3,5};//O()
 arr = mergesorted(arr);
         System.out.println(Arrays.toString(arr));}
     static int[] mergesorted(int[] arr){
